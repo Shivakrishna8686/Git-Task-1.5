@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Website</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="scripts.js" defer></script>
+</head>
+<body>
+    <h1>Student Management Website</h1>
+    <form method="post" action="/submit_student">
+        <table align="center" border="0" cellpadding="10">
+            <tr>
+                <td colspan="2"><h2 align="center" class="h2">Student Information</h2></td>
+            </tr>
+            <tr>
+                <td><h2>Student Name:</h2></td>
+                <td><input type="text" name="student_name" required></td>
+            </tr>
+            <tr>
+                <td><h2>Student ID:</h2></td>
+                <td><input type="text" name="student_id" required></td>
+            </tr>
+            <tr>
+                <td><h2>Course:</h2></td>
+                <td>
+                    <select name="course" required>
+                        <option value="" selected disabled>Select a course</option>
+                        <option value="Python Fullstack">Python Fullstack</option>
+                        <option value="Java Fullstack">Java Fullstack</option>
+                        <option value="Devops">Devops</option>
+                        <option value="Data Engineering">Data Engineering</option>
+                        <option value="Data Science">Data Science</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><h2>Year:</h2></td>
+                <td><input type="number" name="year" min="1" max="5" required></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center"><button type="submit">Submit</button></td>
+            </tr>
+        </table>
+    </form>
+    <p class="page-link"><a href="lookup.html">Look up a student by ID</a></p>
+</body>
+</html>
